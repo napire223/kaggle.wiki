@@ -13,10 +13,10 @@ Posts json data of a keyword for search engine to backend server.
   **Optional:**                                                                                                                                       
   "related_word=[string]    "                                                                                                                       
 * **Success Response:**                                                                                                                               
-  * **Code:200** <br />                                                                                                                                    
+  * **Code:200** <br />
     **Content:** "{success: "Your registration apply is performed."}"                                                                                   
 * **Error Response:**                                                                                                                                 
-  * **Code:** 404  NOT FOUND <br />                                                                                                                         
+  * **Code:** 404  NOT FOUND <br />
     **Content:** "{error: "User doesn't exist"}"                                                                                                        
   OR                                                                                                                                              
   * Code: 401 NOT ENOUGH INFO                                                                                                                     
