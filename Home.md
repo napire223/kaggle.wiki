@@ -1,5 +1,5 @@
 Welcome to the kaggle wiki!  
-# KEYWORD RESISTRATION VIEW                                                                                                                       
+# Keyword Registration View                                                                                                                       
 ## Resister Keyword                                                                                                                               
 Posts json data of a keyword for search engine to backend server.                                                                                 
 * URL                                                                                                                                             
