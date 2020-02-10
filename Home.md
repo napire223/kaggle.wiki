@@ -17,7 +17,7 @@ Posts json data of a keyword for search engine to backend server.
     **Content:** "{success: "Your registration apply is performed."}"                                                                                   
 * **Error Response:**                                                                                                                                 
   * **Code:** 404  NOT FOUND <br />
-    **Content:** "{error: "User doesn't exist"}"                                                                                                        
-  OR                                                                                                                                              
+    **Content:** "{error: "User doesn't exist"}" <br />                                                                                                        
+  OR <br />                                                                                                                                            
   * Code: 401 NOT ENOUGH INFO                                                                                                                     
     Content: {error: "Your application doesn't have enough params"}
